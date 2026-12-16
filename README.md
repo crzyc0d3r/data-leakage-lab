@@ -1,8 +1,8 @@
-# data-leakage-lab
+# Three forms of data leakage and how to prevent them
 
-A runnable lab that manufactures the three classic forms of **data leakage** in
-ML pipelines and shows, with numbers, how much each one inflates your metrics —
-next to the leak-safe fix.
+Reproduce three forms of data leakage and measure how each affects
+validation scores. Each experiment pairs a flawed pipeline with a
+correction so you can compare them directly.
 
 ## What it does and why
 
@@ -22,6 +22,8 @@ exactly.
 
 Reference: [scikit-learn's guide to data leakage](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage)
 and its [Pipeline docs](https://scikit-learn.org/stable/modules/compose.html).
+
+![Three forms of data leakage and how to prevent them · Architecture and data flow](docs/architecture.svg)
 
 ## Code map
 

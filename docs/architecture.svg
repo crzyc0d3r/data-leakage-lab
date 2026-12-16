@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="781" height="659" viewBox="0 0 781 659" role="img" aria-labelledby="title description">
+  <title id="title">Three forms of data leakage and how to prevent them · Architecture and data flow</title>
+  <desc id="description">Three ways information can leak → Preprocessing Fit on the entire dataset. Three ways information can leak → Time series Shuffle past and future. Three ways information can leak → Target leakage Include information from the outcome. Preprocessing Fit on the entire dataset → Fit transforms within each training fold. Time series Shuffle past and future → Train on the past and test on the future. Target leakage Include information from the outcome → Keep only features available at prediction time.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-clock" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M24 11v14l9 6"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-target" class="glyph"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4" fill="currentColor"/></g>
+    <g id="i-tune" class="glyph"><path d="M5 10h21m10 0h7M5 24h7m10 0h21M5 38h19m10 0h9"/><circle cx="31" cy="10" r="5"/><circle cx="17" cy="24" r="5"/><circle cx="29" cy="38" r="5"/></g>
+  </defs>
+  <rect x="1" y="1" width="779" height="657" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M530.85,76.49 C513.06,88.06 493.28,100.92 474.79,112.95" class="edge-bg"/><path d="M530.85,76.49 C513.06,88.06 493.28,100.92 474.79,112.95" class="edge"/><polygon class="arrow" points="476.76,115.97 466.16,118.56 472.83,109.92"/></g>
+    <g class="gray"><path d="M588.81,76.5 C587.53,110.11 581.71,159.71 560.5,197.01 553.08,210.06 542.77,222.02 531.67,232.54" class="edge-bg"/><path d="M588.81,76.5 C587.53,110.11 581.71,159.71 560.5,197.01 553.08,210.06 542.77,222.02 531.67,232.54" class="edge"/><polygon class="arrow" points="534.33,235 524.24,239.17 529.53,229.62"/></g>
+    <g class="gray"><path d="M604.92,76.39 C626.9,132.53 658.54,240.29 616.5,318.01 609.13,331.63 598.82,343.58 587.08,353.98" class="edge-bg"/><path d="M604.92,76.39 C626.9,132.53 658.54,240.29 616.5,318.01 609.13,331.63 598.82,343.58 587.08,353.98" class="edge"/><polygon class="arrow" points="589.72,356.48 579.47,360.23 585.14,350.91"/></g>
+    <g class="gray"><path d="M325.17,197.5 C299.08,209.67 269.93,223.28 243.02,235.83" class="edge-bg"/><path d="M325.17,197.5 C299.08,209.67 269.93,223.28 243.02,235.83" class="edge"/><polygon class="arrow" points="244.86,238.95 234,240.04 241.81,232.42"/></g>
+    <g class="gray"><path d="M375.24,318.4 C337.34,334.1 293.05,352.45 253.86,368.69" class="edge-bg"/><path d="M375.24,318.4 C337.34,334.1 293.05,352.45 253.86,368.69" class="edge"/><polygon class="arrow" points="255.31,371.99 244.42,372.6 252.55,365.33"/></g>
+    <g class="gray"><path d="M362.34,462.38 C334.05,474.82 303.46,488.26 274.57,500.97" class="edge-bg"/><path d="M362.34,462.38 C334.05,474.82 303.46,488.26 274.57,500.97" class="edge"/><polygon class="arrow" points="276.35,504.12 265.47,504.97 273.45,497.52"/></g>
+    <g class="ink"><rect class="node" x="448" y="0" width="281" height="76" rx="14"/><circle class="well" cx="479" cy="38" r="20"/><use xlink:href="#i-doc" transform="translate(465.8,24.8) scale(.55)"/><text x="609.5" y="32.5" class="main">Three ways information</text><text x="609.5" y="55.5" class="main">can leak</text></g>
+    <g class="green"><rect class="node" x="263.5" y="121.01" width="284" height="76" rx="14"/><circle class="well" cx="294.5" cy="159.01" r="20"/><use xlink:href="#i-grid" transform="translate(281.3,145.81) scale(.55)"/><text x="426.5" y="153.51" class="main">Preprocessing</text><text x="426.5" y="176.51" class="sub">Fit on the entire dataset</text></g>
+    <g class="blue"><rect class="node" x="328" y="242.01" width="275" height="76" rx="14"/><circle class="well" cx="359" cy="280.01" r="20"/><use xlink:href="#i-clock" transform="translate(345.8,266.81) scale(.55)"/><text x="486.5" y="274.51" class="main">Time series</text><text x="486.5" y="297.51" class="sub">Shuffle past and future</text></g>
+    <g class="violet"><rect class="node" x="326" y="363.01" width="295" height="99" rx="14"/><circle class="well" cx="357" cy="412.51" r="20"/><use xlink:href="#i-target" transform="translate(343.8,399.31) scale(.55)"/><text x="494.5" y="395.51" class="main">Target leakage</text><text x="494.5" y="418.51" class="sub">Include information from</text><text x="494.5" y="441.51" class="sub">the outcome</text></g>
+    <g class="violet"><rect class="node" x="0" y="242.01" width="301" height="76" rx="14"/><circle class="well" cx="31" cy="280.01" r="20"/><use xlink:href="#i-tune" transform="translate(17.8,266.81) scale(.55)"/><text x="171.5" y="274.51" class="main">Fit transforms within each</text><text x="171.5" y="297.51" class="main">training fold</text></g>
+    <g class="violet"><rect class="node" x="1.5" y="374.51" width="298" height="76" rx="14"/><circle class="well" cx="32.5" cy="412.51" r="20"/><use xlink:href="#i-tune" transform="translate(19.3,399.31) scale(.55)"/><text x="171.5" y="407.01" class="main">Train on the past and test</text><text x="171.5" y="430.01" class="main">on the future</text></g>
+    <g class="green"><rect class="node" x="16" y="507.01" width="269" height="99" rx="14"/><circle class="well" cx="47" cy="556.51" r="20"/><use xlink:href="#i-check" transform="translate(33.8,543.31) scale(.55)"/><text x="171.5" y="539.51" class="main">Keep only features</text><text x="171.5" y="562.51" class="main">available at prediction</text><text x="171.5" y="585.51" class="main">time</text></g>
+  </g>
+</svg>
